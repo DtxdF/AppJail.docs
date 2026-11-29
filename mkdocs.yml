@@ -58,6 +58,7 @@ nav:
       - Introduction: networking/bridges/intro.md
       - Using Multiple Bridges (advanced): networking/bridges/multi-bridges.md
       - Combining Virtual Networks and Bridges (advanced): networking/bridges/multi-virtual-networks-and-bridges.md
+      - VLAN (advanced): networking/bridges/VLAN.md
     - VNET: networking/VNET.md
     - 'DHCP & SLAAC': networking/DHCP-and-SLAAC.md
     - DNS: networking/DNS.md
@@ -100,9 +101,9 @@ nav:
   - PkgBase: pkgbase.md
   - Jailed GUI (x11) applications: x11.md
 plugins:
-  - with-pdf:
-      cover_subtitle: 'Simple and easy-to-use tool for creating portable jails'
-      cover_logo: 'https://github.com/DtxdF/AppJail/blob/main/assets/img/Imagotype.png?raw=true'
-      output_path: document.pdf
-      copyright: 'Copyright &copy; 2022-2024'
+  #- with-pdf:
+  #    cover_subtitle: 'Simple and easy-to-use tool for creating portable jails'
+  #    cover_logo: 'https://github.com/DtxdF/AppJail/blob/main/assets/img/Imagotype.png?raw=true'
+  #    output_path: document.pdf
+  #    copyright: 'Copyright &copy; 2022-2024'
   - search
